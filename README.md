@@ -1,2 +1,3 @@
-# talleres-contreras-web
-Muestra web Talleres Contreras y Roque
+# Talleres Contreras y Roque
+
+Muestra web. Archivo principal: index.html
