@@ -180,6 +180,10 @@ footer .legallinks{display:flex;flex-wrap:wrap;gap:10px 18px;margin:16px 0 0}foo
 .stats p+p{border-top:1px solid rgb(255 255 255/.28)}
 .stats b{font:700 2.3rem/1 var(--head);text-transform:uppercase;min-width:8.2rem}
 @media(min-width:760px){.stats .wrap{grid-template-columns:repeat(3,1fr);gap:2rem}.stats p+p{border:0}.stats b{min-width:0}}
+
+/* limpieza 31-dic */
+.stats{margin:0 0 8px}.stats b{flex:none;white-space:nowrap;min-width:9.5rem;font-size:2rem}
+@media(min-width:760px){.stats b{min-width:0}.stats p{font-size:.95rem}}
 </style>
 </head>
 <body>
@@ -202,7 +206,7 @@ footer .legallinks{display:flex;flex-wrap:wrap;gap:10px 18px;margin:16px 0 0}foo
         <a href="#sintoma">Síntomas <span aria-hidden="true">→</span></a>
         <a href="#proceso">Proceso <span aria-hidden="true">→</span></a>
         <a href="#taller">Galería <span aria-hidden="true">→</span></a>
-        <a href="#ubicacion">Ubicación <span aria-hidden="true">→</span></a>
+        <a href="#contacto">Ubicación <span aria-hidden="true">→</span></a>
         <a href="#contacto">Contacto <span aria-hidden="true">→</span></a>
         <a href="#cita">Pedir cita <span aria-hidden="true">→</span></a>
         <a href="#dudas">Antes de venir <span aria-hidden="true">→</span></a>
@@ -217,7 +221,6 @@ footer .legallinks{display:flex;flex-wrap:wrap;gap:10px 18px;margin:16px 0 0}foo
         <p class="eyebrow">Polígono Industrial Store · Sevilla</p>
         <h1>Tu taller multimarca en Sevilla, especialista en Mercedes-Benz</h1>
         <p class="lead">Más de 30 años en Sevilla. Diagnosis electrónica, mantenimiento y reparaciones de todo tipo, con personal cualificado y piezas de repuesto originales.</p>
-        <p class="hero-location"><b>📍 C/ Escarpia, 62</b><span>Polígono Industrial Store · Sevilla</span></p>
         <div class="actions">
           <a class="btn primary" href="tel:+34954430099">Llamar: 954 430 099</a>
           <a class="btn light" href="https://www.google.com/maps/dir/?api=1&amp;destination=Talleres+Contreras+y+Roque%2C+Calle+Escarpia+62%2C+Sevilla" target="_blank" rel="noopener">Cómo llegar</a>
@@ -231,36 +234,11 @@ footer .legallinks{display:flex;flex-wrap:wrap;gap:10px 18px;margin:16px 0 0}foo
     </div>
   </div>
 
-  <div class="trustbar" aria-label="Datos de confianza"><div class="wrap">
-    <div>Más de 30 años<span>Reparación del automóvil en Sevilla</span></div>
-    <div>Especialista independiente<span>Mercedes-Benz y multimarca</span></div>
-    <div><a href="#ubicacion">📍 C/ Escarpia, 62<span>Polígono Industrial Store · Cómo llegar</span></a></div>
-    <div>Encargos 24 h<span>Con cita acordada y buzón de llaves</span></div>
-  </div></div>
-
-  <section class="wrap" aria-labelledby="ubicacion">
-    <div class="location">
-      <div>
-        <p class="eyebrow">Ubicación</p>
-        <h2 id="ubicacion">Estamos en el Polígono Industrial Store</h2>
-        <p class="address">C/ Escarpia, 62 · Sevilla</p>
-        <p>Busca el número 62 y el rótulo de Talleres Contreras y Roque. Pulsa «Cómo llegar» y Google Maps te trazará la ruta hasta la puerta del taller.</p>
-        <div class="actions">
-          <a class="btn primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Talleres+Contreras+y+Roque%2C+Calle+Escarpia+62%2C+Sevilla" target="_blank" rel="noopener">Cómo llegar en Google Maps</a>
-          <a class="btn outline" href="tel:+34954430099">Llamar: 954 430 099</a>
-        </div>
-      </div>
-      <div class="location-card">
-        <div class="pin" aria-hidden="true">⌖</div>
-        <strong>Talleres Contreras y Roque</strong><p>C/ Escarpia, 62 · Polígono Industrial Store, Sevilla · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Talleres+Contreras+y+Roque%2C+Calle+Escarpia+62%2C+Sevilla" target="_blank" rel="noopener">Cómo llegar</a></p>
-        <span>C/ Escarpia, 62<br>Polígono Industrial Store, Sevilla</span>
-        <div class="actions">
-          <a class="btn dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=Talleres+Contreras+y+Roque%2C+Calle+Escarpia+62%2C+Sevilla" target="_blank" rel="noopener">Ruta</a>
-          <a class="btn primary" href="#cita">Pedir cita</a>
-        </div>
-      </div>
-    </div>
-  </section>
+  <section class="stats" aria-label="Datos del taller"><div class="wrap">
+    <p><b>+30 años</b><span>reparando y manteniendo coches en Sevilla</span></p>
+    <p><b>Multimarca</b><span>especialista independiente en Mercedes-Benz</span></p>
+    <p><b>24 h</b><span>encargos con cita acordada y buzón de llaves</span></p>
+  </div></section>
   <section class="wrap" aria-labelledby="servicios">
     <h2 class="title" id="servicios">Servicios del taller</h2>
     <div class="grid">
@@ -314,29 +292,9 @@ footer .legallinks{display:flex;flex-wrap:wrap;gap:10px 18px;margin:16px 0 0}foo
     </div>
   </section>
 
-  <section class="wrap" aria-labelledby="experiencia">
-    <h2 class="title" id="experiencia">Un taller de Sevilla con experiencia</h2>
-    <div class="trust">
-      <article class="card"><b>Más de 30 años</b><p>En la reparación del automóvil en Sevilla.</p></article>
-      <article class="card"><b>Personal cualificado</b><p>Para el mantenimiento y la reparación de tu coche.</p></article>
-      <article class="card"><b>Piezas originales</b><p>Trabajamos con piezas de repuesto originales.</p></article>
-    </div>
-    <p style="margin:18px 0 0"><a class="btn dark" href="https://www.google.com/maps/search/?api=1&amp;query=Talleres+Contreras+y+Roque+Calle+Escarpia+62+Sevilla" target="_blank" rel="noopener">Ver el taller y sus reseñas en Google</a></p>
-  </section>
+  
 
-  <section class="wrap" aria-labelledby="mercedes">
-    <div class="mercedes">
-      <h2 id="mercedes">Especialista independiente en Mercedes-Benz</h2>
-      <p>Sin ser concesionario oficial: un taller multimarca de Sevilla con más de 30 años, personal cualificado y diagnosis electrónica por ordenador.</p>
-      <ul>
-        <li>Mecánica general e inyección gasolina y diésel</li>
-        <li>Electricidad, electrónica y sistemas de seguridad</li>
-        <li>Mantenimiento, correas, frenos y amortiguadores</li>
-        <li>Piezas de repuesto originales</li>
-      </ul>
-      <p><a class="btn primary" href="#cita" data-service="Mecánica y diagnosis">Solicitar diagnosis</a></p>
-    </div>
-  </section>
+  
 
   <section class="wrap" aria-labelledby="dudas">
     <h2 class="title" id="dudas">Antes de venir</h2>
@@ -347,11 +305,7 @@ footer .legallinks{display:flex;flex-wrap:wrap;gap:10px 18px;margin:16px 0 0}foo
       <details><summary>¿Es concesionario oficial Mercedes-Benz?</summary><p>No. Es un taller especialista independiente en Mercedes-Benz y multimarca.</p></details>
     </div>
   </section>
-  <section class="stats" aria-label="Datos del taller"><div class="wrap">
-    <p><b>+30 años</b><span>reparando y manteniendo coches en Sevilla</span></p>
-    <p><b>Multimarca</b><span>especialista independiente en Mercedes-Benz</span></p>
-    <p><b>24 h</b><span>encargos con cita acordada y buzón de llaves</span></p>
-  </div></section>
+  
   <section class="wrap split" aria-labelledby="contacto">
     <article class="card contact">
       <h2 class="title" id="contacto" style="margin-top:0">Contacto</h2>
